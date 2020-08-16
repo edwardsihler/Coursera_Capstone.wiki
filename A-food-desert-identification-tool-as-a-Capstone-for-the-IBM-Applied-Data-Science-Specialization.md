@@ -1,5 +1,5 @@
 # Identification of "food deserts" is vitial for a number of groups such as:
-
+## Introduction
 Identification of "food deserts" is vitial for a number of groups such as: 
 1. The grocer looking to build a store
 2. Zoneing officals looking to locate a store to improve the local comunity 
@@ -21,3 +21,40 @@ In this project I will endevor to develope a tool using foursquare data, US cens
 https://www.usccr.gov/pubs/docs/IL-FoodDeserts-2011.pdf
 
 Additionaly accepted definition of a food desert is lots of fast food with relatively few grocery stores but the population should also be included such that it is not just the ratio fast food to grocery stores but also the population that matters becuase only fast food in a airport with no fixed population is much less an issue than say a residential area where lack of access to affordable alternatives to fast food is important to community health.
+
+
+***
+
+## Data Sources, Descriptions and Issues noted
+
+* Foursquare for food store types and locations.
+
+* Chicago zip codes
+    * https://namecensus.com/igapo/zip_codes/metropolitan-areas/metro-zip/Chicago%20(IL)1.html
+
+* Us population by zipcode
+    * https://s3.amazonaws.com/SplitwiseBlogJB/2010+Census+Population+By+Zipcode+(ZCTA).csv
+
+* lat long of us zipcodes
+    * https://public.opendatasoft.com/explore/dataset/us-zip-code-latitude-and-longitude/table/
+    * https://public.opendatasoft.com/explore/dataset/us-zip-code-latitude-and-longitude/download/?format=csv&timezone=America/New_York&lang=en&use_labels_for_header=true&csv_separator=%3B
+
+* Folium for mapping and plotting
+
+* Foursquare in particular categories
+    * https://developer.foursquare.com/docs/build-with-foursquare/categories/
+    * From the Resaurant group
+        * Fast Food Restaurant
+    * From the Food and Dining Shop group
+        * Liquor Store
+        * Convenience Store
+        * Farmers Market
+        * Organic Grocery
+        * Supermarket
+        * Grocery Store
+
+## Data Usage:
+The data will be combinded to generate a data set consiting of a count of the Facebook groups with Grocery stores and like as good things while Fast Food and Liquor Stores counting as bad each as a ratio of population then it is time for stats to see what can be learned and what models can be built
+
+## Data Issues Discussion
+* I had originally planned to use London in the UK but the post codes covered too few people and too little area thus trying to form geographic areas and populations became an issue.  It would have been a very interesting project to create these larger areas taking into account things like the London wall, rivers and other geographic barriers.
