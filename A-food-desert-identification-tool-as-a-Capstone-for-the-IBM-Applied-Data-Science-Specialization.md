@@ -62,10 +62,16 @@ Pulling in the zip code population data
 Pulling in the zip code location data
 ![Zip Code location](https://github.com/edwardsihler/Coursera_Capstone/blob/master/zipCodeLocations.png)
 
+It is import to note that the zipcode population data can represent more than one zipcode thus not all of the Chicago zipcodes will be present in the merged data.
+
+Putting it all together her are the first 30 of 315 Chicago zipcodes
+![unified location zipcode population date](https://github.com/edwardsihler/Coursera_Capstone/blob/master/unifiedChicagoZipPopLocation.png)
+
+
 Using the folium library the collected zipcodes were overlayed just to check that we are looking at Chicago.
 ![Chicago Zip Codes](https://github.com/edwardsihler/Coursera_Capstone/blob/master/zipCodeMap.png)
 
-It is import to note that the zipcode population data can represent more than one zipcode thus not all of the Chicago zipcodes will be present in the merged data.
+
 
 ### Data Issues Discussion:
 * I had originally planned to use London in the UK but the post codes covered too few people and too little area thus trying to form geographic areas and populations became an issue.  It would have been a very interesting project to create these larger areas taking into account things like the London wall, rivers and other geographic barriers.
