@@ -56,5 +56,8 @@ Additionaly accepted definition of a food desert is lots of fast food with relat
 ## Data Usage:
 The data will be combinded to generate a data set consiting of a count of the Facebook groups with Grocery stores and like as good things while Fast Food and Liquor Stores counting as bad each as a ratio of population then it is time for stats to see what can be learned and what models can be built
 
+Using the folium library the collected zipcodes were overlayed just to check that we are looking at Chicago.
+![Chicago Zip Codes](https://github.com/edwardsihler/Coursera_Capstone/blob/master/zipCodeMap.png)
+
 ### Data Issues Discussion:
 * I had originally planned to use London in the UK but the post codes covered too few people and too little area thus trying to form geographic areas and populations became an issue.  It would have been a very interesting project to create these larger areas taking into account things like the London wall, rivers and other geographic barriers.
