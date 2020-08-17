@@ -61,3 +61,12 @@ Using the folium library the collected zipcodes were overlayed just to check tha
 
 ### Data Issues Discussion:
 * I had originally planned to use London in the UK but the post codes covered too few people and too little area thus trying to form geographic areas and populations became an issue.  It would have been a very interesting project to create these larger areas taking into account things like the London wall, rivers and other geographic barriers.
+
+
+## Methodology
+
+## Results
+
+## Discussion
+
+## Conclusion
