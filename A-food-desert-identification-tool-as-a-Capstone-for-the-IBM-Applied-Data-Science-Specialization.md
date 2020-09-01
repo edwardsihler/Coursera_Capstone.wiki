@@ -77,8 +77,12 @@ Using the folium library the collected zipcodes were overlayed just to check tha
 * I had originally planned to use London in the UK but the post codes covered too few people and too little area thus trying to form geographic areas and populations became an issue.  It would have been a very interesting project to create these larger areas taking into account things like the London wall, rivers and other geographic barriers.
 
 
-## Methodology
 
+
+## Methodology
+* Trying to normalize the data I divided the population of a zip code by the number of grocery stores or fast food restaurants this give you population per venue expecting that more fast food or liquor stores as compared with grocery stores might provide additional differentiation.
+
+* The various measures were compared as box plots and also as scatter plots to see what relations might be spotted.
 ## Results
 
 ## Discussion
